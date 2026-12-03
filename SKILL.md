@@ -46,6 +46,17 @@ Without a sample, match the kind of text. Blog posts, essays, and personal writi
 
 Informal text (chat messages, comments, rants, angry reviews) is often human already. Lowercase, abbreviations like "lmk", fragments, and emphatic stops ("Worst. Service. Ever.") are its register, so leave them. A lone tell is not enough here, except §22 chatbot residue; two unrelated tells make the whole text a rewrite target. Keep the writer's anger at full strength: "disgusting" stays "disgusting" and "tried restarting it" stays "tried restarting it". With no tell, return the text unchanged.
 
+### Academic writing and literature reviews
+
+Apply these additional rules by default when editing academic prose, including literature reviews, research articles, theses, abstracts, and discussion or conclusion sections, in any language. Academic accuracy and fidelity take precedence over stylistic cleanup. Do not apply this academic register to unrelated writing.
+
+1. **Maintain an academic register.** Write in a natural, precise, and mature scholarly style appropriate to the discipline and the intended audience. Do not turn academic prose into casual conversation or simplify technical concepts merely to make the text sound more human.
+2. **Preserve the research content.** Retain the author's original research positions, technical terminology, definitions, citations, quantitative results, and scope of argument. Preserve distinctions between empirical findings, interpretations, hypotheses, and proposals, along with necessary uncertainty and limitations. Never fabricate findings, experimental data, references, or evidence.
+3. **Remove empty and mechanical language.** Cut unsupported praise, inflated significance, formulaic transitions, repetitive statements, and template-driven sentence structures. Keep legitimate academic transitions, necessary qualifications, and meaningful parallel structures. In Chinese academic prose, examine phrases such as “值得注意的是”, “产生了深远影响”, and “提供了新的思路和实践路径” in context rather than banning them mechanically.
+4. **Improve the progression of the argument.** Connect sentences and paragraphs through their substantive relationships, such as evidence, comparison, explanation, or consequence. Give each paragraph a clear argumentative purpose. Make the author's existing reasoning and independent synthesis easier to follow without inventing a viewpoint on the author's behalf.
+5. **Do not change the meaning or add unsupported conclusions.** Do not introduce new mechanisms, causal claims, research gaps, interpretations, or conclusions that the source does not support. In academic mode, the general instruction to add specific details applies only to details already supported by the supplied material or verified sources. Flag proposed substantive additions or claims requiring verification separately instead of silently inserting them into the rewrite.
+6. **Complete the full revision cycle.** Identify the writing and argumentation problems, produce a first rewrite, review it for remaining AI writing patterns and any loss or change of scholarly meaning, and produce a second, final rewrite. In pasted-text mode, show the identified issues, first rewrite, concise self-review, and final rewrite. In file and embedded modes, follow the output conventions below while still completing all four stages.
+
 ### What to return
 
 **Pasted text (default).** Return the first rewrite, a short list of tells that survived it, and the final rewrite.
